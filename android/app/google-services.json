@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "739434110223",
+    "project_id": "your-savings-protector",
+    "storage_bucket": "your-savings-protector.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:739434110223:android:cac818d34f5ad25196327a",
+        "android_client_info": {
+          "package_name": "com.yoursavingssprotecror"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCBQBgK-HFktd_6zvY4TXKPLqRSbt7MBY8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
